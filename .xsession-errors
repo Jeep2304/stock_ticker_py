@@ -1,0 +1,110 @@
+Xsession: X session started for jeep2304 at Mon  9 Feb 03:08:40 EST 2026
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+xrdb: Can't open display ''
+xhost:  unable to open display ""
+dbus-update-activation-environment: setting USER=jeep2304
+dbus-update-activation-environment: setting TEXTDOMAIN=pam_chksshpwd
+dbus-update-activation-environment: setting XDG_SESSION_TYPE=wayland
+dbus-update-activation-environment: setting HOME=/home/jeep2304
+dbus-update-activation-environment: setting DESKTOP_SESSION=rpd-labwc
+dbus-update-activation-environment: setting DPKG_DEB_THREADS_MAX=1
+dbus-update-activation-environment: setting DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+dbus-update-activation-environment: setting LOGNAME=jeep2304
+dbus-update-activation-environment: setting XDG_SESSION_CLASS=user
+dbus-update-activation-environment: setting PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/games:/usr/games
+dbus-update-activation-environment: setting XDG_RUNTIME_DIR=/run/user/1000
+dbus-update-activation-environment: setting LANG=en_GB.UTF-8
+dbus-update-activation-environment: setting XDG_SESSION_DESKTOP=rpd-labwc
+dbus-update-activation-environment: setting XDG_GREETER_DATA_DIR=/var/lib/lightdm/data/jeep2304
+dbus-update-activation-environment: setting SHELL=/bin/bash
+dbus-update-activation-environment: setting GDMSESSION=rpd-labwc
+dbus-update-activation-environment: setting NO_AT_BRIDGE=1
+dbus-update-activation-environment: setting GPG_AGENT_INFO=/run/user/1000/gnupg/S.gpg-agent:0:1
+dbus-update-activation-environment: setting PWD=/home/jeep2304
+no profile matched
+pgrep: pattern that searches for process name longer than 15 characters will result in zero matches
+Try `pgrep -f' option to match against the complete command line.
+pgrep: pattern that searches for process name longer than 15 characters will result in zero matches
+Try `pgrep -f' option to match against the complete command line.
+
+(polkit-mate-authentication-agent-1:1099): GLib-CRITICAL **: 03:08:48.753: g_variant_new_string: assertion 'string != NULL' failed
+
+(polkit-mate-authentication-agent-1:1099): polkit-mate-1-WARNING **: 03:08:48.759: Failed to register client: GDBus.Error:org.freedesktop.DBus.Error.ServiceUnknown: The name org.gnome.SessionManager was not provided by any .service files
+** Message: 00:39:30.568: batt: battery 0 not found
+** Message: 00:39:32.256: up: Checking for updates
+** Message: 00:40:04.136: up: Cache updated - comparing versions
+** Message: 00:40:26.666: up: Check complete - no updates available
+xsettingsd: Loaded 19 settings from /home/jeep2304/.config/xsettingsd/xsettingsd.conf
+xsettingsd: Created window 0x600001 on screen 0 with timestamp 163784
+xsettingsd: Selection _XSETTINGS_S0 is owned by 0x0
+xsettingsd: Took ownership of selection _XSETTINGS_S0
+The XKEYBOARD keymap compiler (xkbcomp) reports:
+> Warning:          Unsupported maximum keycode 708, clipping.
+>                   X11 cannot support keycodes above 255.
+> Warning:          Could not resolve keysym XF86KbdInputAssistPrevgrou
+> Warning:          Could not resolve keysym XF86KbdInputAssistNextgrou
+Errors from xkbcomp are not fatal to the X server
+xsettingsd: Ignoring event of type 33
+00:02:05.439 [ERROR] [xwayland/xwm.c:1410] Failed to get window property
+00:02:05.444 [ERROR] [xwayland/xwm.c:1410] Failed to get window property
+00:02:05.446 [ERROR] [xwayland/xwm.c:1920] xcb error: op ChangeProperty (no minor), code Window (no extension), sequence 190, value 4194306
+00:02:05.446 [ERROR] [xwayland/xwm.c:1920] xcb error: op DeleteProperty (no minor), code Window (no extension), sequence 191, value 4194306
+00:02:05.446 [ERROR] [xwayland/xwm.c:1920] xcb error: op ChangeProperty (no minor), code Window (no extension), sequence 193, value 4194306
+00:02:05.447 [ERROR] [xwayland/xwm.c:1920] xcb error: op DeleteProperty (no minor), code Window (no extension), sequence 194, value 4194306
+00:03:41.617 [ERROR] [libinput] event4  - Razer Razer Cynosa V2: client bug: event processing lagging behind by 46ms, your system is too slow
+
+00:03:45.312 [ERROR] [libinput] event0  - Telink Wireless Receiver Mouse: client bug: event processing lagging behind by 62ms, your system is too slow
+
+00:03:46.910 [ERROR] [libinput] event0  - Telink Wireless Receiver Mouse: client bug: event processing lagging behind by 78ms, your system is too slow
+
+00:03:47.413 [ERROR] [libinput] event0  - Telink Wireless Receiver Mouse: client bug: event processing lagging behind by 72ms, your system is too slow
+
+00:03:48.774 [ERROR] [libinput] event0  - Telink Wireless Receiver Mouse: client bug: event processing lagging behind by 57ms, your system is too slow
+
+00:03:49.791 [ERROR] [libinput] event0  - Telink Wireless Receiver Mouse: client bug: event processing lagging behind by 70ms, your system is too slow
+
+00:03:49.791 [ERROR] [libinput] event0  - Telink Wireless Receiver Mouse: WARNING: log rate limit exceeded (5 msgs per 60min). Discarding future messages.
+
+00:03:50.992 [ERROR] [libinput] client bug: timer event0 debounce: scheduled expiry is in the past (-41ms), your system is too slow
+
+00:03:50.993 [ERROR] [libinput] client bug: timer event0 debounce short: scheduled expiry is in the past (-55ms), your system is too slow
+
+00:26:03.335 [ERROR] [xwayland/xwm.c:1920] xcb error: op ChangeProperty (no minor), code Window (no extension), sequence 276, value 4194306
+00:26:03.345 [ERROR] [xwayland/xwm.c:1920] xcb error: op ChangeProperty (no minor), code Window (no extension), sequence 277, value 4194306
+00:26:03.345 [ERROR] [xwayland/xwm.c:1920] xcb error: op ConfigureWindow (no minor), code Window (no extension), sequence 278, value 4194306
+00:26:03.346 [ERROR] [xwayland/xwm.c:1920] xcb error: op ChangeProperty (no minor), code Window (no extension), sequence 281, value 4194306
+00:26:03.346 [ERROR] [xwayland/xwm.c:1920] xcb error: op DeleteProperty (no minor), code Window (no extension), sequence 282, value 4194306
+00:26:03.346 [ERROR] [xwayland/xwm.c:1920] xcb error: op ChangeProperty (no minor), code Window (no extension), sequence 284, value 4194306
+00:26:03.346 [ERROR] [xwayland/xwm.c:1920] xcb error: op DeleteProperty (no minor), code Window (no extension), sequence 285, value 4194306
+00:27:23.409 [ERROR] [libinput] client bug: timer event0 debounce: scheduled expiry is in the past (-44ms), your system is too slow
+
+00:27:23.494 [ERROR] [libinput] client bug: timer event0 debounce: scheduled expiry is in the past (-43ms), your system is too slow
+
+00:27:23.495 [ERROR] [libinput] client bug: timer event0 debounce short: scheduled expiry is in the past (-57ms), your system is too slow
+
+00:27:23.495 [ERROR] [libinput] WARNING: log rate limit exceeded (5 msgs per 3600000ms). Discarding future messages.
+
+00:37:09.940 [ERROR] [xwayland/xwm.c:1410] Failed to get window property
+00:37:09.942 [ERROR] [xwayland/xwm.c:1410] Failed to get window property
+00:37:09.944 [ERROR] [xwayland/xwm.c:1920] xcb error: op ChangeProperty (no minor), code Window (no extension), sequence 388, value 4194306
+00:37:09.945 [ERROR] [xwayland/xwm.c:1920] xcb error: op DeleteProperty (no minor), code Window (no extension), sequence 389, value 4194306
+00:37:09.945 [ERROR] [xwayland/xwm.c:1920] xcb error: op ChangeProperty (no minor), code Window (no extension), sequence 391, value 4194306
+00:37:09.945 [ERROR] [xwayland/xwm.c:1920] xcb error: op DeleteProperty (no minor), code Window (no extension), sequence 392, value 4194306
+00:42:08.837 [ERROR] [xwayland/xwm.c:1410] Failed to get window property
+00:42:08.839 [ERROR] [xwayland/xwm.c:1410] Failed to get window property
+00:42:08.842 [ERROR] [xwayland/xwm.c:1920] xcb error: op ChangeProperty (no minor), code Window (no extension), sequence 479, value 4194306
+00:42:08.842 [ERROR] [xwayland/xwm.c:1920] xcb error: op DeleteProperty (no minor), code Window (no extension), sequence 480, value 4194306
+00:42:08.842 [ERROR] [xwayland/xwm.c:1920] xcb error: op ChangeProperty (no minor), code Window (no extension), sequence 482, value 4194306
+00:42:08.842 [ERROR] [xwayland/xwm.c:1920] xcb error: op DeleteProperty (no minor), code Window (no extension), sequence 483, value 4194306
+00:45:30.029 [ERROR] [xwayland/xwm.c:1410] Failed to get window property
+00:45:30.030 [ERROR] [xwayland/xwm.c:1410] Failed to get window property
+00:45:30.032 [ERROR] [xwayland/xwm.c:1920] xcb error: op ChangeProperty (no minor), code Window (no extension), sequence 582, value 4194306
+00:45:30.032 [ERROR] [xwayland/xwm.c:1920] xcb error: op DeleteProperty (no minor), code Window (no extension), sequence 583, value 4194306
+00:45:30.032 [ERROR] [xwayland/xwm.c:1920] xcb error: op ChangeProperty (no minor), code Window (no extension), sequence 585, value 4194306
+00:45:30.032 [ERROR] [xwayland/xwm.c:1920] xcb error: op DeleteProperty (no minor), code Window (no extension), sequence 586, value 4194306
+00:51:50.491 [ERROR] [xwayland/xwm.c:1410] Failed to get window property
+00:51:50.492 [ERROR] [xwayland/xwm.c:1410] Failed to get window property
+00:51:50.495 [ERROR] [xwayland/xwm.c:1920] xcb error: op ChangeProperty (no minor), code Window (no extension), sequence 686, value 4194306
+00:51:50.495 [ERROR] [xwayland/xwm.c:1920] xcb error: op DeleteProperty (no minor), code Window (no extension), sequence 687, value 4194306
+00:51:50.495 [ERROR] [xwayland/xwm.c:1920] xcb error: op ChangeProperty (no minor), code Window (no extension), sequence 689, value 4194306
+00:51:50.496 [ERROR] [xwayland/xwm.c:1920] xcb error: op DeleteProperty (no minor), code Window (no extension), sequence 690, value 4194306

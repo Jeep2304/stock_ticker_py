@@ -1,0 +1,2 @@
+[default-routes]
+alsa_card.platform-3f902000.hdmi:profile:output:hdmi-stereo=["hdmi-output-0"]
